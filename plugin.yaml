@@ -1,5 +1,5 @@
 name: piloterr
-version: 1.1.0
+version: 1.1.1
 description: "Web scraping for Hermes: fetch any page with the crawler, rendering or webunlocker engine, and get structured data from Google, Bing, Brave, LinkedIn, Amazon, eBay, Walmart, Instagram, X, Crunchbase, Indeed, Yelp, Zillow and more, through the Piloterr API. Also a web_extract backend."
 author: Piloterr
 license: MIT

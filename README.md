@@ -237,7 +237,7 @@ The backend is extract only, so keep a search backend for `web_search` (or use `
 
 ## What it does on your machine
 
-- **Network:** calls `https://api.piloterr.com` only, with your `PILOTERR_API_KEY`. Calls use credits on your Piloterr account.
+- **Network:** calls `https://api.piloterr.com` only, with your `PILOTERR_API_KEY`. Calls use credits on your Piloterr account. A redirect to any other address is refused, so the key never leaves the API host.
 - **Credentials:** reads the key only through Hermes's secret scope. It stores nothing.
 - **Nothing else:** no files written, no processes started, no telemetry, no self-update. Standard library only, no dependencies.
 
