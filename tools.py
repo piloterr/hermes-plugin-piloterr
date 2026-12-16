@@ -10,15 +10,15 @@ from .schemas import TOOLS
 
 FETCH_PAGE = "piloterr_fetch_page"
 DEFAULT_MAX_CHARACTERS = 20000
-ENGINE_CREDITS = {"crawler": 1, "rendering": 2, "webunlocker": 3}
+ENGINE_CREDITS = {"crawler": 100, "rendering": 200, "webunlocker": 300}
 
 FETCH_PAGE_SCHEMA = {
     "name": FETCH_PAGE,
     "description": (
         "Fetch a web page through Piloterr and return its readable text (or its HTML). Pick the engine for the site: "
-        "crawler is a plain HTTP request (1 credit, fastest; static and server-rendered pages); rendering loads the page "
-        "in a headless browser so JavaScript runs (2 credits; single-page apps, lazy content; can wait for a selector); "
-        "webunlocker gets past anti-bot protection such as Cloudflare, DataDome, Akamai or PerimeterX (3 credits; "
+        "crawler is a plain HTTP request (100 credits, fastest; static and server-rendered pages); rendering loads the page "
+        "in a headless browser so JavaScript runs (200 credits; single-page apps, lazy content; can wait for a selector); "
+        "webunlocker gets past anti-bot protection such as Cloudflare, DataDome, Akamai or PerimeterX (300 credits; "
         "approved domains only). Start with crawler, move to rendering when the text is empty, and to webunlocker when the "
         "page is blocked. piloterr_website_antibot tells you which protection a site uses."
     ),

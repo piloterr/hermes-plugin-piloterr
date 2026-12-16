@@ -208,7 +208,7 @@ def test_fetch_page_defaults_to_crawler_text(api_key, calls):
     assert request.full_url.startswith("https://api.piloterr.com/v2/website/crawler?")
     assert query(request) == {"query": "https://example.com"}
     assert request.get_header("X-api-key") == "test-key"
-    assert result["engine"] == "crawler" and result["credits"] == 1
+    assert result["engine"] == "crawler" and result["credits"] == 100
     assert result["title"] == "Example Domain"
     assert "This domain is for examples." in result["content"]
     assert "track()" not in result["content"]
@@ -224,7 +224,7 @@ def test_fetch_page_rendering_sends_wait_options(api_key, calls):
     request = calls[0]["request"]
     assert "/v2/website/rendering?" in request.full_url
     assert query(request) == {"query": "https://example.com", "wait_in_seconds": "3", "wait_for": "#app", "block_ads": "True"}
-    assert result["credits"] == 2
+    assert result["credits"] == 200
 
 
 def test_fetch_page_webunlocker_ignores_rendering_options(api_key, calls):
@@ -232,7 +232,7 @@ def test_fetch_page_webunlocker_ignores_rendering_options(api_key, calls):
     result = run("piloterr_fetch_page", {"url": "https://example.com", "engine": "webunlocker", "wait_for": "#app"})
     assert "/v2/website/webunlocker?" in calls[0]["request"].full_url
     assert query(calls[0]["request"]) == {"query": "https://example.com"}
-    assert result["credits"] == 3
+    assert result["credits"] == 300
 
 
 def test_fetch_page_html_and_truncation(api_key, calls):

@@ -6,7 +6,7 @@ API path, {argument: API parameter}, fixed parameters, credits per call, README 
 
 TOOLS = {
     'piloterr_website_antibot': (
-        'Detect which anti-bot protection a website uses (Cloudflare, DataDome, Akamai, PerimeterX and others), with the vendor, a confidence level and the clues found. Run it before scraping a site to pick the piloterr_fetch_page engine. Costs 1 Piloterr credit per call.',
+        'Detect which anti-bot protection a website uses (Cloudflare, DataDome, Akamai, PerimeterX and others), with the vendor, a confidence level and the clues found. Run it before scraping a site to pick the piloterr_fetch_page engine. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -26,11 +26,11 @@ TOOLS = {
         '/v2/website/antibot',
         {'query': 'query', 'timeout': 'timeout'},
         {},
-        '1',
+        '100',
         'Websites',
     ),
     'piloterr_website_technology': (
-        'List the technologies a website runs on: CMS, frameworks, analytics, CDN, hosting and more. Pass a URL with http:// or https://. Costs 1 Piloterr credit per call.',
+        'List the technologies a website runs on: CMS, frameworks, analytics, CDN, hosting and more. Pass a URL with http:// or https://. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -50,11 +50,11 @@ TOOLS = {
         '/v2/website/technology',
         {'query': 'query', 'mode': 'mode'},
         {},
-        '1',
+        '100',
         'Websites',
     ),
     'piloterr_website_contacts': (
-        'Crawl a website and collect the email addresses, phone numbers and social media profiles it shows. Pass a URL with http:// or https://. Costs 1 Piloterr credit per call.',
+        'Crawl a website and collect the email addresses, phone numbers and social media profiles it shows. Pass a URL with http:// or https://. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -74,11 +74,11 @@ TOOLS = {
         '/v2/website/email_phone_extractor',
         {'query': 'query', 'country_code': 'country_code'},
         {},
-        '1',
+        '100',
         'Websites',
     ),
     'piloterr_google_search': (
-        'Google web search: organic results, knowledge graph and related searches. Supports Google operators, country (gl), language (hl), location, time filters (tbs) and pagination. Costs 1 Piloterr credit per call.',
+        'Google web search: organic results, knowledge graph and related searches. Supports Google operators, country (gl), language (hl), location, time filters (tbs) and pagination. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -138,11 +138,11 @@ TOOLS = {
         '/v2/google/search',
         {'query': 'query', 'tbs': 'tbs', 'location': 'location', 'uule': 'uule', 'google_domain': 'google_domain', 'gl': 'gl', 'hl': 'hl', 'cr': 'cr', 'lr': 'lr', 'page': 'page', 'num': 'num', 'safe': 'safe'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_google_news': (
-        'Google News search: articles with title, source, date, snippet and link, filtered by country, language and location. Costs 1 Piloterr credit per call.',
+        'Google News search: articles with title, source, date, snippet and link, filtered by country, language and location. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -194,11 +194,11 @@ TOOLS = {
         '/v2/google/news',
         {'query': 'query', 'location': 'location', 'uule': 'uule', 'google_domain': 'google_domain', 'gl': 'gl', 'hl': 'hl', 'cr': 'cr', 'lr': 'lr', 'page': 'page', 'num': 'num'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_google_images': (
-        'Google Images search: images with title, source page, image URL and size. Costs 1 Piloterr credit per call.',
+        'Google Images search: images with title, source page, image URL and size. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -242,11 +242,11 @@ TOOLS = {
         '/v2/google/images',
         {'query': 'query', 'google_domain': 'google_domain', 'gl': 'gl', 'hl': 'hl', 'cr': 'cr', 'lr': 'lr', 'page': 'page', 'safe': 'safe'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_google_videos': (
-        'Google Videos search: videos from YouTube and other platforms, with title, channel, duration, date and link. Costs 1 Piloterr credit per call.',
+        'Google Videos search: videos from YouTube and other platforms, with title, channel, duration, date and link. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -302,11 +302,11 @@ TOOLS = {
         '/v2/google/videos',
         {'query': 'query', 'location': 'location', 'uule': 'uule', 'google_domain': 'google_domain', 'gl': 'gl', 'hl': 'hl', 'cr': 'cr', 'lr': 'lr', 'page': 'page', 'num': 'num', 'safe': 'safe'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_google_shopping': (
-        'Google Shopping search: product listings with price, rating, merchant and product ID. Costs 1 Piloterr credit per call.',
+        'Google Shopping search: product listings with price, rating, merchant and product ID. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -358,11 +358,11 @@ TOOLS = {
         '/v2/google/shopping',
         {'query': 'query', 'page': 'page', 'location': 'location', 'uule': 'uule', 'google_domain': 'google_domain', 'gl': 'gl', 'hl': 'hl', 'cr': 'cr', 'lr': 'lr', 'safe': 'safe'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_google_maps': (
-        'Google Maps search: local businesses matching a name or keyword, with address, phone number, website, rating, reviews and coordinates. Costs 3 Piloterr credits per call.',
+        'Google Maps search: local businesses matching a name or keyword, with address, phone number, website, rating, reviews and coordinates. Costs 300 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -378,11 +378,11 @@ TOOLS = {
         '/v2/google/maps',
         {'query': 'query'},
         {},
-        '3',
+        '300',
         'Search engines',
     ),
     'piloterr_google_jobs': (
-        'Google Jobs search: job listings matching a keyword, with title, category, location and description. Costs 1 Piloterr credit per call.',
+        'Google Jobs search: job listings matching a keyword, with title, category, location and description. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -398,11 +398,11 @@ TOOLS = {
         '/v2/google/jobs',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_bing_search': (
-        'Bing web search: organic results, with market (mkt), country (cc), location and pagination. Costs 1 Piloterr credit per call.',
+        'Bing web search: organic results, with market (mkt), country (cc), location and pagination. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -446,11 +446,11 @@ TOOLS = {
         '/v2/bing/search',
         {'query': 'query', 'page': 'page', 'num': 'num', 'location': 'location', 'lat': 'lat', 'lon': 'lon', 'mkt': 'mkt', 'cc': 'cc'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_brave_search': (
-        'Brave Search web search: organic results, with country (gl), language (hl) and pagination. Costs 1 Piloterr credit per call.',
+        'Brave Search web search: organic results, with country (gl), language (hl) and pagination. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -478,11 +478,11 @@ TOOLS = {
         '/v2/brave/search',
         {'query': 'query', 'page': 'page', 'gl': 'gl', 'hl': 'hl'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_duckduckgo_search': (
-        'DuckDuckGo web search: organic results, with region and language. Costs 1 Piloterr credit per call.',
+        'DuckDuckGo web search: organic results, with region and language. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -510,11 +510,11 @@ TOOLS = {
         '/v2/duckduckgo/search',
         {'query': 'query', 'page': 'page', 'gl': 'gl', 'hl': 'hl'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_yahoo_search': (
-        'Yahoo web search: organic results, with country and language. Costs 1 Piloterr credit per call.',
+        'Yahoo web search: organic results, with country and language. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -542,11 +542,11 @@ TOOLS = {
         '/v2/yahoo/search',
         {'query': 'query', 'page': 'page', 'gl': 'gl', 'hl': 'hl'},
         {},
-        '1',
+        '100',
         'Search engines',
     ),
     'piloterr_linkedin_company': (
-        'LinkedIn company page: industry, staff count, headquarters, locations, description, specialities, followers and recent posts. Pass query (company slug, URL or ID) or domain (website domain, for example stripe.com). Costs 1 Piloterr credit per call.',
+        'LinkedIn company page: industry, staff count, headquarters, locations, description, specialities, followers and recent posts. Pass query (company slug, URL or ID) or domain (website domain, for example stripe.com). Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -564,11 +564,11 @@ TOOLS = {
         '/v2/linkedin/company/info',
         {'query': 'query', 'domain': 'domain'},
         {},
-        '1',
+        '100',
         'LinkedIn',
     ),
     'piloterr_linkedin_profile': (
-        'Public LinkedIn profile of a person: headline, summary, location, experiences, education, skills, languages and certifications. Pass a username, profile URL or member ID. Costs 1 Piloterr credit per call.',
+        'Public LinkedIn profile of a person: headline, summary, location, experiences, education, skills, languages and certifications. Pass a username, profile URL or member ID. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -584,11 +584,11 @@ TOOLS = {
         '/v2/linkedin/profile/info',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'LinkedIn',
     ),
     'piloterr_linkedin_post': (
-        'One LinkedIn post: text, author, date, likes, comments, hashtags and shared links. Pass a post URL or post ID. Costs 1 Piloterr credit per call.',
+        'One LinkedIn post: text, author, date, likes, comments, hashtags and shared links. Pass a post URL or post ID. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -604,11 +604,11 @@ TOOLS = {
         '/v2/linkedin/post/info',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'LinkedIn',
     ),
     'piloterr_linkedin_job_search': (
-        'Search LinkedIn job offers by keyword, with filters for experience level, job type, date posted, remote or on-site, distance, location (geo_id) and company. Costs 1 Piloterr credit per call.',
+        'Search LinkedIn job offers by keyword, with filters for experience level, job type, date posted, remote or on-site, distance, location (geo_id) and company. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -654,11 +654,11 @@ TOOLS = {
         '/v2/linkedin/job/search',
         {'keyword': 'keyword', 'experience_level': 'experience_level', 'job_type': 'job_type', 'when': 'when', 'flexibility': 'flexibility', 'distance': 'distance', 'geo_id': 'geo_id', 'company_id': 'company_id', 'page': 'page'},
         {},
-        '1',
+        '100',
         'LinkedIn',
     ),
     'piloterr_linkedin_job': (
-        'One LinkedIn job offer: title, company, location, description, seniority, employment type, applicants and salary when shown. Pass a job URL or job ID. Costs 1 Piloterr credit per call.',
+        'One LinkedIn job offer: title, company, location, description, seniority, employment type, applicants and salary when shown. Pass a job URL or job ID. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -674,11 +674,11 @@ TOOLS = {
         '/v2/linkedin/job/info',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'LinkedIn',
     ),
     'piloterr_instagram_user': (
-        'Public Instagram profile: bio, followers, following, posts, verification, website and business category. Pass a username or profile URL. Costs 1 Piloterr credit per call.',
+        'Public Instagram profile: bio, followers, following, posts, verification, website and business category. Pass a username or profile URL. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -694,11 +694,11 @@ TOOLS = {
         '/v2/instagram/user/info',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'Social networks',
     ),
     'piloterr_instagram_post': (
-        'One Instagram post or reel: caption, likes, comments count, video views, location and media URLs. Pass a post URL or shortcode. Costs 1 Piloterr credit per call.',
+        'One Instagram post or reel: caption, likes, comments count, video views, location and media URLs. Pass a post URL or shortcode. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -714,11 +714,11 @@ TOOLS = {
         '/v2/instagram/post/info',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'Social networks',
     ),
     'piloterr_x_profile': (
-        'Public X (Twitter) profile: bio, location, followers, following, post count, verification and images. Pass a username, @handle or profile URL. Costs 2 Piloterr credits per call.',
+        'Public X (Twitter) profile: bio, location, followers, following, post count, verification and images. Pass a username, @handle or profile URL. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -738,11 +738,11 @@ TOOLS = {
         '/v2/x/profile/info',
         {'query': 'query', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'Social networks',
     ),
     'piloterr_x_post': (
-        'One X (Twitter) post: text, author, likes, reposts, views and media. Pass a status URL or post ID. Costs 2 Piloterr credits per call.',
+        'One X (Twitter) post: text, author, likes, reposts, views and media. Pass a status URL or post ID. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -762,11 +762,11 @@ TOOLS = {
         '/v2/x/post/info',
         {'query': 'query', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'Social networks',
     ),
     'piloterr_pinterest_user': (
-        'Public Pinterest profile: bio, website, followers, pin and board counts, verification. Pass a username or profile URL. Costs 1 Piloterr credit per call.',
+        'Public Pinterest profile: bio, website, followers, pin and board counts, verification. Pass a username or profile URL. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -782,11 +782,11 @@ TOOLS = {
         '/v2/pinterest/user/info',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'Social networks',
     ),
     'piloterr_github_user': (
-        'Public GitHub user profile: bio, company, location, followers, repositories and public email addresses. Costs 1 Piloterr credit per call.',
+        'Public GitHub user profile: bio, company, location, followers, repositories and public email addresses. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -802,11 +802,11 @@ TOOLS = {
         '/v2/github/user/info',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'Social networks',
     ),
     'piloterr_amazon_search': (
-        'Amazon product search on any Amazon marketplace (domain parameter, for example amazon.fr): products with ASIN, title, price, rating and reviews count, with pagination. Costs 1 Piloterr credit per call.',
+        'Amazon product search on any Amazon marketplace (domain parameter, for example amazon.fr): products with ASIN, title, price, rating and reviews count, with pagination. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -830,11 +830,11 @@ TOOLS = {
         '/v2/amazon/search',
         {'query': 'query', 'domain': 'domain', 'page': 'page'},
         {},
-        '1',
+        '100',
         'E-commerce',
     ),
     'piloterr_amazon_product': (
-        'One Amazon product by ASIN: title, price, stock, features, images, rating and seller. Set domain for marketplaces other than amazon.com. Costs 1 Piloterr credit per call.',
+        'One Amazon product by ASIN: title, price, stock, features, images, rating and seller. Set domain for marketplaces other than amazon.com. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -854,11 +854,11 @@ TOOLS = {
         '/v2/amazon/product',
         {'query': 'query', 'domain': 'domain'},
         {},
-        '1',
+        '100',
         'E-commerce',
     ),
     'piloterr_amazon_offers': (
-        'Third-party seller offers for one Amazon product by ASIN: seller, price, discount and delivery. Costs 1 Piloterr credit per call.',
+        'Third-party seller offers for one Amazon product by ASIN: seller, price, discount and delivery. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -882,11 +882,11 @@ TOOLS = {
         '/v2/amazon/product/offer',
         {'query': 'query', 'domain': 'domain', 'page': 'page'},
         {},
-        '1',
+        '100',
         'E-commerce',
     ),
     'piloterr_ebay_search': (
-        'eBay listings search by keyword (ebay.com) or by a search URL from another eBay site: price, seller and pagination. Costs 3 Piloterr credits per call.',
+        'eBay listings search by keyword (ebay.com) or by a search URL from another eBay site: price, seller and pagination. Costs 300 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -910,11 +910,11 @@ TOOLS = {
         '/v2/ebay/search',
         {'query': 'query', 'page': 'page', 'return_page_source': 'return_page_source'},
         {},
-        '3',
+        '300',
         'E-commerce',
     ),
     'piloterr_ebay_product': (
-        'One eBay listing by item ID or item URL: title, price, condition, seller, shipping, returns, items sold and specifications. Costs 3 Piloterr credits per call.',
+        'One eBay listing by item ID or item URL: title, price, condition, seller, shipping, returns, items sold and specifications. Costs 300 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -934,11 +934,11 @@ TOOLS = {
         '/v2/ebay/product',
         {'query': 'query', 'return_page_source': 'return_page_source'},
         {},
-        '3',
+        '300',
         'E-commerce',
     ),
     'piloterr_walmart_search': (
-        'Walmart.com search from a full search URL: product cards with price, rating, availability and pagination. Costs 2 Piloterr credits per call.',
+        'Walmart.com search from a full search URL: product cards with price, rating, availability and pagination. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -954,11 +954,11 @@ TOOLS = {
         '/v2/walmart/search',
         {'query': 'query'},
         {},
-        '2',
+        '200',
         'E-commerce',
     ),
     'piloterr_walmart_product': (
-        'One Walmart.com product from its /ip/ URL: price, rating, images, fulfillment, specifications and availability. Costs 2 Piloterr credits per call.',
+        'One Walmart.com product from its /ip/ URL: price, rating, images, fulfillment, specifications and availability. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -974,11 +974,11 @@ TOOLS = {
         '/v2/walmart/product',
         {'query': 'query'},
         {},
-        '2',
+        '200',
         'E-commerce',
     ),
     'piloterr_aliexpress_search': (
-        'AliExpress search by keyword or search URL: products with price, rating, sold count and pagination. Costs 2 Piloterr credits per call.',
+        'AliExpress search by keyword or search URL: products with price, rating, sold count and pagination. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -998,11 +998,11 @@ TOOLS = {
         '/v2/aliexpress/search',
         {'query': 'query', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'E-commerce',
     ),
     'piloterr_aliexpress_product': (
-        'One AliExpress product from its /item/ URL: title, images, seller, price, specifications, delivery and FAQs. Costs 2 Piloterr credits per call.',
+        'One AliExpress product from its /item/ URL: title, images, seller, price, specifications, delivery and FAQs. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1022,11 +1022,11 @@ TOOLS = {
         '/v2/aliexpress/product',
         {'query': 'query', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'E-commerce',
     ),
     'piloterr_target_search': (
-        'Target.com search by keyword or search URL: products with price, rating and pagination. Costs 2 Piloterr credits per call.',
+        'Target.com search by keyword or search URL: products with price, rating and pagination. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1050,11 +1050,11 @@ TOOLS = {
         '/v2/target/search',
         {'query': 'query', 'page': 'page', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'E-commerce',
     ),
     'piloterr_target_product': (
-        'One Target.com product by URL or TCIN: price, description, images and variations. Costs 2 Piloterr credits per call.',
+        'One Target.com product by URL or TCIN: price, description, images and variations. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1074,11 +1074,11 @@ TOOLS = {
         '/v2/target/product',
         {'query': 'query', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'E-commerce',
     ),
     'piloterr_bestbuy_search': (
-        'Best Buy (US or Canada) search by keyword or search URL: products with price, rating and pagination. Costs 2 Piloterr credits per call.',
+        'Best Buy (US or Canada) search by keyword or search URL: products with price, rating and pagination. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1110,11 +1110,11 @@ TOOLS = {
         '/v2/bestbuy/search',
         {'query': 'query', 'region': 'region', 'page': 'page', 'sort': 'sort', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'E-commerce',
     ),
     'piloterr_bestbuy_product': (
-        'One Best Buy (US or Canada) product from its URL: title, price, brand, stock, images, categories and specifications. Costs 2 Piloterr credits per call.',
+        'One Best Buy (US or Canada) product from its URL: title, price, brand, stock, images, categories and specifications. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1134,11 +1134,11 @@ TOOLS = {
         '/v2/bestbuy/product',
         {'query': 'query', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'E-commerce',
     ),
     'piloterr_crunchbase_company': (
-        'Crunchbase company profile: description, categories, founding date, headcount, location, social links, funding summary and financial highlights. Pass query (name, permalink or URL) or domain. Costs 2 Piloterr credits per call.',
+        'Crunchbase company profile: description, categories, founding date, headcount, location, social links, funding summary and financial highlights. Pass query (name, permalink or URL) or domain. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1156,11 +1156,11 @@ TOOLS = {
         '/v2/crunchbase/company/info',
         {'query': 'query', 'domain': 'domain'},
         {},
-        '2',
+        '200',
         'Companies and jobs',
     ),
     'piloterr_crunchbase_person': (
-        'Crunchbase person profile: career history, investments and board positions. Pass a name, permalink or URL. Costs 2 Piloterr credits per call.',
+        'Crunchbase person profile: career history, investments and board positions. Pass a name, permalink or URL. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1176,11 +1176,11 @@ TOOLS = {
         '/v2/crunchbase/people/info',
         {'query': 'query'},
         {},
-        '2',
+        '200',
         'Companies and jobs',
     ),
     'piloterr_trustpilot_company': (
-        'Trustpilot company profile: trust score, star rating, reviews count, categories, contact details and how the company answers reviews. Pass a Trustpilot URL or the company domain. Costs 1 Piloterr credit per call.',
+        'Trustpilot company profile: trust score, star rating, reviews count, categories, contact details and how the company answers reviews. Pass a Trustpilot URL or the company domain. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1196,11 +1196,11 @@ TOOLS = {
         '/v2/trustpilot/company/info',
         {'query': 'query'},
         {},
-        '1',
+        '100',
         'Companies and jobs',
     ),
     'piloterr_g2_product': (
-        'G2 product page: rating, pricing, categories, alternatives and the reviews shown on the page. Pass a product slug or URL. Costs 2 Piloterr credits per call.',
+        'G2 product page: rating, pricing, categories, alternatives and the reviews shown on the page. Pass a product slug or URL. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1224,11 +1224,11 @@ TOOLS = {
         '/v2/g2/product/info',
         {'query': 'query', 'nps_score': 'nps_score', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'Companies and jobs',
     ),
     'piloterr_similarweb_domain': (
-        'Similarweb traffic estimate for a domain: monthly visits, bounce rate, global and country rank, top keywords and traffic sources. Pass a bare domain such as example.com. Costs 2 Piloterr credits per call.',
+        'Similarweb traffic estimate for a domain: monthly visits, bounce rate, global and country rank, top keywords and traffic sources. Pass a bare domain such as example.com. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1244,11 +1244,11 @@ TOOLS = {
         '/v2/similarweb/domain',
         {'query': 'query'},
         {},
-        '2',
+        '200',
         'Companies and jobs',
     ),
     'piloterr_indeed_job_search': (
-        'Indeed job search (fr.indeed.com by default) by keyword or Indeed search URL: job cards with salary snippets and pagination. Costs 2 Piloterr credits per call.',
+        'Indeed job search (fr.indeed.com by default) by keyword or Indeed search URL: job cards with salary snippets and pagination. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1272,11 +1272,11 @@ TOOLS = {
         '/v2/indeed/job/search',
         {'query': 'query', 'page': 'page', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'Companies and jobs',
     ),
     'piloterr_indeed_job': (
-        'One Indeed job offer by URL or job key: full description and structured salary. Costs 2 Piloterr credits per call.',
+        'One Indeed job offer by URL or job key: full description and structured salary. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1296,11 +1296,11 @@ TOOLS = {
         '/v2/indeed/job/info',
         {'query': 'query', 'return_page_source': 'return_page_source'},
         {},
-        '2',
+        '200',
         'Companies and jobs',
     ),
     'piloterr_glassdoor_company': (
-        'Glassdoor company profile by URL or employer ID: rating, reviews count, size, revenue, industry, headquarters and description. Costs 2 Piloterr credits per call.',
+        'Glassdoor company profile by URL or employer ID: rating, reviews count, size, revenue, industry, headquarters and description. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1320,11 +1320,11 @@ TOOLS = {
         '/v2/glassdoor/company/info',
         {'query': 'query', 'domain': 'domain'},
         {},
-        '2',
+        '200',
         'Companies and jobs',
     ),
     'piloterr_yelp_search': (
-        'Yelp search from a full search URL (find_desc and find_loc): businesses with rating, categories, photos and sponsored flag, with pagination. Costs 2 Piloterr credits per call.',
+        'Yelp search from a full search URL (find_desc and find_loc): businesses with rating, categories, photos and sponsored flag, with pagination. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1340,11 +1340,11 @@ TOOLS = {
         '/v2/yelp/search',
         {'query': 'query'},
         {},
-        '2',
+        '200',
         'Local, travel and real estate',
     ),
     'piloterr_yelp_business': (
-        'One Yelp business from its /biz/ URL: phone, address, website, hours and claim status. Costs 2 Piloterr credits per call.',
+        'One Yelp business from its /biz/ URL: phone, address, website, hours and claim status. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1360,11 +1360,11 @@ TOOLS = {
         '/v2/yelp/business',
         {'query': 'query'},
         {},
-        '2',
+        '200',
         'Local, travel and real estate',
     ),
     'piloterr_yelp_reviews': (
-        'Reviews of one Yelp business by business ID: rating, text, author and photos, with pagination. Costs 2 Piloterr credits per call.',
+        'Reviews of one Yelp business by business ID: rating, text, author and photos, with pagination. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1384,11 +1384,11 @@ TOOLS = {
         '/v2/yelp/reviews',
         {'query': 'query', 'page': 'page'},
         {},
-        '2',
+        '200',
         'Local, travel and real estate',
     ),
     'piloterr_expedia_hotels': (
-        'Expedia hotel search from a full search URL (destination and dates in the URL): hotels with price, rating and availability. Costs 2 Piloterr credits per call.',
+        'Expedia hotel search from a full search URL (destination and dates in the URL): hotels with price, rating and availability. Costs 200 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1404,11 +1404,11 @@ TOOLS = {
         '/v2/expedia/search',
         {'query': 'query'},
         {},
-        '2',
+        '200',
         'Local, travel and real estate',
     ),
     'piloterr_zillow_search': (
-        'Zillow listings from a search or map URL: price, beds, baths, coordinates and listing status. Costs 3 Piloterr credits per call.',
+        'Zillow listings from a search or map URL: price, beds, baths, coordinates and listing status. Costs 300 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1424,11 +1424,11 @@ TOOLS = {
         '/v2/zillow/search',
         {'query': 'query'},
         {},
-        '3',
+        '300',
         'Local, travel and real estate',
     ),
     'piloterr_zillow_property': (
-        'One Zillow property from its homedetails URL: specifications, photos, schools, tax history and listing agent. Costs 3 Piloterr credits per call.',
+        'One Zillow property from its homedetails URL: specifications, photos, schools, tax history and listing agent. Costs 300 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -1444,7 +1444,7 @@ TOOLS = {
         '/v2/zillow/property',
         {'query': 'query'},
         {},
-        '3',
+        '300',
         'Local, travel and real estate',
     ),
     'piloterr_usage': (
