@@ -149,7 +149,7 @@ Each tool calls one Piloterr endpoint and returns its JSON as is. Search tools t
 | `piloterr_amazon_offers` | Third-party seller offers for one Amazon product by ASIN: seller, price, discount and delivery. | `query` | 100 |
 | `piloterr_ebay_search` | eBay listings search by keyword (ebay.com) or by a search URL from another eBay site: price, seller and pagination. | `query` | 300 |
 | `piloterr_ebay_product` | One eBay listing by item ID or item URL: title, price, condition, seller, shipping, returns, items sold and specifications. | `query` | 300 |
-| `piloterr_walmart_search` | Walmart.com search from a full search URL: product cards with price, rating, availability and pagination. | `query` | 200 |
+| `piloterr_walmart_search` | Walmart.com search from a full search URL: product cards with price, rating, availability and pagination. | `query` | 100 |
 | `piloterr_walmart_product` | One Walmart.com product from its /ip/ URL: price, rating, images, fulfillment, specifications and availability. | `query` | 200 |
 | `piloterr_aliexpress_search` | AliExpress search by keyword or search URL: products with price, rating, sold count and pagination. | `query` | 200 |
 | `piloterr_aliexpress_product` | One AliExpress product from its /item/ URL: title, images, seller, price, specifications, delivery and FAQs. | `query` | 200 |

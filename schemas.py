@@ -938,7 +938,7 @@ TOOLS = {
         'E-commerce',
     ),
     'piloterr_walmart_search': (
-        'Walmart.com search from a full search URL: product cards with price, rating, availability and pagination. Costs 200 Piloterr credits per call.',
+        'Walmart.com search from a full search URL: product cards with price, rating, availability and pagination. Costs 100 Piloterr credits per call.',
         {
             "type": "object",
             "properties": {
@@ -954,7 +954,7 @@ TOOLS = {
         '/v2/walmart/search',
         {'query': 'query'},
         {},
-        '200',
+        '100',
         'E-commerce',
     ),
     'piloterr_walmart_product': (
